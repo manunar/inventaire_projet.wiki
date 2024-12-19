@@ -40,5 +40,4 @@ Une fois que vous avez généré des données ou effectué une recherche, vous p
 
 Le **Système de Gestion d'Inventaire Fictif** offre une solution simple et rapide pour manipuler un inventaire fictif. Avec ses trois fonctionnalités principales — génération de données, recherche et exportation — il permet de créer, explorer et sauvegarder des inventaires fictifs pour divers cas d'utilisation. Ce système est particulièrement utile pour les tests, les démonstrations, ou pour toute personne souhaitant travailler avec des données fictives d'inventaire. 
 
-Si vous avez des questions ou des suggestions d'amélioration, n'hésitez pas à ouvrir une issue ou à proposer une modification !
 
