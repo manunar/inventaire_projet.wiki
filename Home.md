@@ -2,4 +2,4 @@
 
 - [Fonctionnalités du programme](Fonctionnalités)
 - [Rapport sur l’utilisation des outils d’IA](Rapport)
-- [Vidéo](https://ephec-my.sharepoint.com/personal/he202422_students_ephec_be/_layouts/15/stream.aspx?id=%2Fpersonal%2Fhe202422_students_ephec_be%2FDocuments%2Fscript-perso%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef5090a26-da46-4d10-8289-1c2736409cf1)
+- [Vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202422_students_ephec_be/EYvUXQmdwxNEmOtsPj_WifABbsBuAWtUdWf2GNfXOpaJHg?e=DUB915&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
